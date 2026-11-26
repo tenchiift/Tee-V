@@ -1,0 +1,5 @@
+package kg;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class n2 extends z0 {
+}

@@ -1,0 +1,14 @@
+package kg;
+
+import com.ctc.wstx.cfg.XmlConsts;
+import com.huawei.openalliance.ad.ppskit.constant.aw;
+import com.huawei.openalliance.ad.ppskit.constant.cz;
+import com.huawei.openalliance.ad.ppskit.utils.dh;
+import com.unity3d.services.ads.gmascar.utils.ScarConstants;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class b3 {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final Object f26523a = dc.b0.g(new cc.j(aw.hq, new cc.j("العربية", "Arabic")), new cc.j("be", new cc.j("Белару́ская", "Belarusian")), new cc.j(ScarConstants.BN_SIGNAL_KEY, new cc.j("বাঙালি", "Bengali")), new cc.j(dh.f18614a, new cc.j("中文", "Chinese")), new cc.j("nl", new cc.j("Nederlandse", "Dutch")), new cc.j("de", new cc.j("Deutsch", "German")), new cc.j("en", new cc.j("English", "English")), new cc.j("et", new cc.j("Eesti", "Estonian")), new cc.j("fa", new cc.j("فارسی", "Persian")), new cc.j("fr", new cc.j("Français", "French")), new cc.j(ScarConstants.IN_SIGNAL_KEY, new cc.j("Bahasa Indo", "Indonesian")), new cc.j("it", new cc.j("Italiano", "Italian")), new cc.j("iw", new cc.j("עברית", "Hebrew")), new cc.j("hi", new cc.j("हिंदी", "Hindi")), new cc.j("ja", new cc.j("日本語", "Japanese")), new cc.j("ko", new cc.j("한국어", "Korean")), new cc.j("lv", new cc.j("Latviešu", "Latvian")), new cc.j("lt", new cc.j("Lietuvių", "Lithuanian")), new cc.j("ms", new cc.j("Melayu", "Malay")), new cc.j("pl", new cc.j("Polski", "Polish")), new cc.j("pt", new cc.j("Português", "Portuguese")), new cc.j("pa", new cc.j("ਪੰਜਾਬੀ", "Panjabi")), new cc.j("ru", new cc.j("Русский", "Russian")), new cc.j("sr", new cc.j("Srpski", "Serbian")), new cc.j("es", new cc.j("Español", "Spanish")), new cc.j(cz.f14672a, new cc.j("Türk", "Turkish")), new cc.j("uk", new cc.j("Українська", "Ukrainian")), new cc.j("el", new cc.j("Ελληνική", "Greek")), new cc.j("hr", new cc.j("Hrvatski", "Croatian")), new cc.j("sv", new cc.j("Svenska", "Swedish")), new cc.j("ro", new cc.j("Română", "Romanian")), new cc.j("cs", new cc.j("Český", "Czech")), new cc.j("bg", new cc.j("Български", "Bulgarian")), new cc.j("vi", new cc.j("Tiếng Việt", "Vietnamese")), new cc.j("uz", new cc.j("Oʻzbek tili", "Uzbek")), new cc.j("th", new cc.j("ไทย", "Thai")), new cc.j("az", new cc.j("Azərbaycanca", "Azerbaijani")), new cc.j("hu", new cc.j("Magyar", "Hungarian")), new cc.j("bs", new cc.j("Bosanski", "Bosnian")), new cc.j("da", new cc.j("Dansk", "Danish")), new cc.j("fi", new cc.j("Suomi", "Finnish")), new cc.j("ka", new cc.j("ქართული", "Georgian")), new cc.j(XmlConsts.XML_SA_NO, new cc.j("Norsk", "Norwegian")), new cc.j("sk", new cc.j("Slovenčina", "Slovak")), new cc.j("sl", new cc.j("Slovenščina", "Slovenian")), new cc.j("sq", new cc.j("Shqip", "Albanian")), new cc.j("ur", new cc.j("اردو", "Urdu")));
+}

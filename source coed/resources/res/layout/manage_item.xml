@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:background="@drawable/selector_menu"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <studio.scillarium.ottnavigator.ui.views.ChannelIconView
+        android:id="@+id/icon"
+        android:layout_width="@dimen/list_icon_width"
+        android:layout_height="match_parent"/>
+    <TextView
+        android:textSize="?attr/font_small"
+        android:textColor="?attr/fg_normal"
+        android:ellipsize="end"
+        android:id="@+id/title"
+        android:padding="@dimen/padding_normal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:includeFontPadding="false"
+        android:fontFamily="sans-serif-condensed"
+        android:textAlignment="center"/>
+</LinearLayout>

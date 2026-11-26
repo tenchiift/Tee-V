@@ -1,0 +1,11 @@
+###### Class com.huawei.openalliance.ad.inter.listeners.a (com.huawei.openalliance.ad.inter.listeners.a)
+.class public interface abstract Lcom/huawei/openalliance/ad/inter/listeners/a;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract Code()V
+.end method
+
+.method public abstract V()V
+.end method

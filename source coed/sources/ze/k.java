@@ -1,0 +1,28 @@
+package ze;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class k {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final String f37631a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final String f37632b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final long f37633c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final String f37634d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final String f37635e;
+
+    public k(String str, String str2, String str3, String str4, long j) {
+        this.f37631a = str;
+        this.f37632b = str2;
+        this.f37633c = j;
+        this.f37634d = str3;
+        this.f37635e = str4;
+    }
+}

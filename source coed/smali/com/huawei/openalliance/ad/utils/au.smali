@@ -1,0 +1,238 @@
+###### Class com.huawei.openalliance.ad.utils.au (com.huawei.openalliance.ad.utils.au)
+.class public abstract Lcom/huawei/openalliance/ad/utils/au;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field private static final Code:Ljava/lang/String; = "StoUtils"
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static B(Landroid/content/Context;)Ljava/lang/String;
+    .registers 2
+
+    if-nez p0, :cond_5
+
+    const-string p0, ""
+
+    return-object p0
+
+    :cond_5
+    :try_start_5
+    invoke-virtual {p0}, Landroid/content/Context;->getExternalCacheDir()Ljava/io/File;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_17
+
+    invoke-static {p0}, Lcom/huawei/openalliance/ad/utils/q;->V(Ljava/io/File;)Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_f
+    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_f} :catch_10
+
+    return-object p0
+
+    :catch_10
+    const-string p0, "StoUtils"
+
+    const-string v0, "getExternalFilesDir exception, use memory card folder."
+
+    invoke-static {p0, v0}, Lcom/huawei/hms/ads/ex;->I(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_17
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public static Code(Landroid/content/Context;)Ljava/lang/String;
+    .registers 2
+
+    invoke-static {}, Lcom/huawei/openalliance/ad/utils/au;->V()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_d
+
+    invoke-static {p0}, Lcom/huawei/openalliance/ad/utils/au;->I(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_d
+
+    return-object v0
+
+    :cond_d
+    invoke-static {p0}, Lcom/huawei/openalliance/ad/utils/au;->V(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static Code()Z
+    .registers 3
+
+    :try_start_0
+    invoke-static {}, Lcom/huawei/openalliance/ad/utils/bb;->Code()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_13
+
+    invoke-static {}, Landroid/os/Environment;->isExternalStorageRemovable()Z
+
+    move-result v0
+    :try_end_a
+    .catchall {:try_start_0 .. :try_end_a} :catchall_b
+
+    return v0
+
+    :catchall_b
+    move-exception v0
+
+    const-string v1, "StoUtils"
+
+    const-string v2, "isExternalStorageRemovable, "
+
+    invoke-static {v2, v1, v0}, Landroidx/appcompat/widget/x;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_13
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public static I(Landroid/content/Context;)Ljava/lang/String;
+    .registers 3
+
+    if-nez p0, :cond_5
+
+    const-string p0, ""
+
+    return-object p0
+
+    :cond_5
+    const/4 v0, 0x0
+
+    :try_start_6
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getExternalFilesDir(Ljava/lang/String;)Ljava/io/File;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_18
+
+    invoke-static {p0}, Lcom/huawei/openalliance/ad/utils/q;->V(Ljava/io/File;)Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_10
+    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_10} :catch_11
+
+    return-object p0
+
+    :catch_11
+    const-string p0, "StoUtils"
+
+    const-string v1, "getExternalFilesDir exception, use memory card folder."
+
+    invoke-static {p0, v1}, Lcom/huawei/hms/ads/ex;->I(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_18
+    return-object v0
+.end method
+
+.method public static V(Landroid/content/Context;)Ljava/lang/String;
+    .registers 2
+
+    const-string v0, ""
+
+    if-nez p0, :cond_5
+
+    return-object v0
+
+    :cond_5
+    invoke-virtual {p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+
+    move-result-object p0
+
+    if-nez p0, :cond_c
+
+    return-object v0
+
+    :cond_c
+    invoke-static {p0}, Lcom/huawei/openalliance/ad/utils/q;->V(Ljava/io/File;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static V()Z
+    .registers 2
+
+    const-string v0, "mounted"
+
+    invoke-static {}, Landroid/os/Environment;->getExternalStorageState()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_15
+
+    invoke-static {}, Lcom/huawei/openalliance/ad/utils/au;->Code()Z
+
+    move-result v0
+
+    if-nez v0, :cond_13
+
+    goto :goto_15
+
+    :cond_13
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_15
+    :goto_15
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public static Z(Landroid/content/Context;)Ljava/lang/String;
+    .registers 2
+
+    const-string v0, ""
+
+    if-nez p0, :cond_5
+
+    return-object v0
+
+    :cond_5
+    invoke-virtual {p0}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+
+    move-result-object p0
+
+    if-nez p0, :cond_c
+
+    return-object v0
+
+    :cond_c
+    invoke-static {p0}, Lcom/huawei/openalliance/ad/utils/q;->V(Ljava/io/File;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

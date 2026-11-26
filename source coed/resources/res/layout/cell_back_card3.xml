@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@drawable/item_bg_selector"
+    android:padding="@dimen/cell_t_padding"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <studio.scillarium.icon.IconView
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/cell_t_image_height"
+        android:src="@drawable/ic_back"
+        android:tint="?attr/fg_normal"
+        android:alpha="0.6"/>
+    <studio.scillarium.ottnavigator.ui.views.OutlineTextView
+        android:textSize="?attr/font_small"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/back_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textScaleX="0.9"
+        android:lines="3"
+        android:includeFontPadding="false"
+        android:fontFamily="sans-serif-condensed"/>
+</LinearLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:background="@drawable/item_bg_selector"
+    android:paddingLeft="@dimen/padding_list_item_h"
+    android:paddingTop="@dimen/padding_list_item_v"
+    android:paddingRight="@dimen/padding_list_item_h"
+    android:paddingBottom="@dimen/padding_list_item_v"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/padding_list_item_h"
+    android:paddingVertical="@dimen/padding_list_item_v">
+    <studio.scillarium.ottnavigator.ui.views.ChannelIconView
+        android:id="@+id/category_icon"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:alpha="0.5"/>
+    <studio.scillarium.ottnavigator.ui.views.OutlineTextView
+        android:textSize="?attr/font_large"
+        android:ellipsize="marquee"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/category_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="4dp"
+        android:layout_marginRight="4dp"
+        android:textScaleX="0.95"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:includeFontPadding="false"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:layout_marginHorizontal="4dp"/>
+</LinearLayout>

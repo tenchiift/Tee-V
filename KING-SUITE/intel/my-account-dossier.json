@@ -1,0 +1,13 @@
+{
+  "_note": "Public dossier from the seller's own unauthenticated API — GET /api/id?id=akmalizzat0701 (2026-11-25)",
+  "record_no": 848,
+  "id": "akmalizzat0701",
+  "found": true,
+  "expiry": "",
+  "expiry_meaning": "EMPTY = the page's own code (public.html) skips the expiry check → your ID NEVER EXPIRES as coded",
+  "upstream_playlist_source": "https://drive.usercontent.google.com/u/0/uc?id=1Xog2kIZjEfAjW2wUrQerzQMyszS_buPv&export=download",
+  "upstream_state": "ROTTEN — serves an HTML page with a JS redirect to a downloadwap.com wallpaper JPG + filler dots, NOT an M3U playlist",
+  "stats": { "total_clicks": 173, "uniqueDevice_cookie_based": 13, "lastClick": "26/11/2026 07:34:39" },
+  "device_tracking_flaw": "Every request mints a FRESH sr_device_key cookie (verified twice: two different UUIDs on consecutive hits) → 'unique devices' counter and any 'auto-ban' logic built on it are unreliable/meaningless",
+  "admin_panel": "https://kingid.vercel.app — single-password login via POST /api/auth; backend is a GOOGLE SHEET ('URL yang disimpan dalam Google Sheet' comment in public.html)"
+}

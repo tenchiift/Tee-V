@@ -1,0 +1,52 @@
+package com.unity3d.services.ads.api;
+
+import com.TryRoom;
+import com.unity3d.services.ads.gmascar.GMA;
+import com.unity3d.services.ads.gmascar.GMAScarAdapterBridge;
+import com.unity3d.services.core.webview.bridge.WebViewCallback;
+import com.unity3d.services.core.webview.bridge.WebViewExposed;
+import kb.d;
+
+/* JADX INFO: loaded from: classes3.dex */
+public class GMAScar {
+    private static final GMAScarAdapterBridge gmaScarAdapterBridge = GMA.getInstance().getBridge();
+
+    @WebViewExposed
+    public static void getSCARSignal(String str, String str2, WebViewCallback webViewCallback) {
+        gmaScarAdapterBridge.getSCARSignal(str, d.valueOf(str2.toUpperCase()));
+        webViewCallback.invoke(new Object[0]);
+    }
+
+    @WebViewExposed
+    public static void getVersion(WebViewCallback webViewCallback) {
+        gmaScarAdapterBridge.getVersion();
+        webViewCallback.invoke(new Object[0]);
+    }
+
+    @WebViewExposed
+    public static void initializeScar(WebViewCallback webViewCallback) {
+        GMAScarAdapterBridge gMAScarAdapterBridge = gmaScarAdapterBridge;
+        webViewCallback.invoke(new Object[0]);
+    }
+
+    public static void isInitialized(WebViewCallback webViewCallback) {
+        gmaScarAdapterBridge.isInitialized();
+        webViewCallback.invoke(new Object[0]);
+    }
+
+    @WebViewExposed
+    public static void load(String str, String str2, Boolean bool, String str3, String str4, Integer num, WebViewCallback webViewCallback) {
+        GMAScarAdapterBridge gMAScarAdapterBridge = gmaScarAdapterBridge;
+        bool.booleanValue();
+        num.intValue();
+        TryRoom.DianePie();
+        webViewCallback.invoke(new Object[0]);
+    }
+
+    @WebViewExposed
+    public static void show(String str, String str2, Boolean bool, WebViewCallback webViewCallback) {
+        GMAScarAdapterBridge gMAScarAdapterBridge = gmaScarAdapterBridge;
+        TryRoom.DianePie();
+        webViewCallback.invoke(new Object[0]);
+    }
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/item_bg_selector"
+    android:paddingLeft="12dp"
+    android:paddingTop="4dp"
+    android:paddingRight="12dp"
+    android:paddingBottom="4dp"
+    android:layout_width="364dp"
+    android:layout_height="199dp">
+    <android.widget.ImageView
+        android:layout_gravity="center"
+        android:id="@+id/app_wallpaper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"/>
+    <studio.scillarium.ottnavigator.ui.views.OutlineTextView
+        android:textSize="?attr/font_huge"
+        android:textColor="?attr/fg_normal"
+        android:id="@+id/wallpaper_title"
+        android:background="#0000"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:fontFamily="sans-serif-condensed"
+        android:textAlignment="center"
+        app:layout_constraintBottom_toBottomOf="@+id/app_wallpaper"
+        app:layout_constraintEnd_toEndOf="@+id/app_wallpaper"
+        app:layout_constraintStart_toStartOf="@+id/app_wallpaper"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

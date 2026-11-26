@@ -1,0 +1,766 @@
+###### Class j$.time.chrono.d0 (j$.time.chrono.d0)
+.class public final Lj$/time/chrono/d0;
+.super Lj$/time/chrono/d;
+
+
+# static fields
+.field private static final serialVersionUID:J = 0x120bd9be64a3de1eL
+
+
+# instance fields
+.field public final transient a:Lj$/time/f;
+
+
+# direct methods
+.method public constructor <init>(Lj$/time/f;)V
+    .registers 3
+
+    invoke-direct {p0}, Lj$/time/chrono/d;-><init>()V
+
+    const-string v0, "isoDate"
+
+    invoke-static {p1, v0}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iput-object p1, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    return-void
+.end method
+
+.method private readObject(Ljava/io/ObjectInputStream;)V
+    .registers 3
+
+    new-instance p1, Ljava/io/InvalidObjectException;
+
+    const-string v0, "Deserialization via serialization delegate"
+
+    invoke-direct {p1, v0}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method private writeReplace()Ljava/lang/Object;
+    .registers 3
+
+    new-instance v0, Lj$/time/chrono/f0;
+
+    const/4 v1, 0x7
+
+    invoke-direct {v0, v1, p0}, Lj$/time/chrono/f0;-><init>(BLjava/lang/Object;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final D()Lj$/time/chrono/n;
+    .registers 3
+
+    invoke-virtual {p0}, Lj$/time/chrono/d0;->J()I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-lt v0, v1, :cond_a
+
+    sget-object v0, Lj$/time/chrono/e0;->ROC:Lj$/time/chrono/e0;
+
+    return-object v0
+
+    :cond_a
+    sget-object v0, Lj$/time/chrono/e0;->BEFORE_ROC:Lj$/time/chrono/e0;
+
+    return-object v0
+.end method
+
+.method public final E(JLj$/time/temporal/s;)Lj$/time/chrono/b;
+    .registers 4
+
+    invoke-super {p0, p1, p2, p3}, Lj$/time/chrono/d;->E(JLj$/time/temporal/s;)Lj$/time/chrono/b;
+
+    move-result-object p1
+
+    check-cast p1, Lj$/time/chrono/d0;
+
+    return-object p1
+.end method
+
+.method public final F(J)Lj$/time/chrono/b;
+    .registers 4
+
+    iget-object v0, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    invoke-virtual {v0, p1, p2}, Lj$/time/f;->N(J)Lj$/time/f;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lj$/time/chrono/d0;->L(Lj$/time/f;)Lj$/time/chrono/d0;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final G(J)Lj$/time/chrono/b;
+    .registers 4
+
+    iget-object v0, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    invoke-virtual {v0, p1, p2}, Lj$/time/f;->O(J)Lj$/time/f;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lj$/time/chrono/d0;->L(Lj$/time/f;)Lj$/time/chrono/d0;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final H(J)Lj$/time/chrono/b;
+    .registers 4
+
+    iget-object v0, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    invoke-virtual {v0, p1, p2}, Lj$/time/f;->P(J)Lj$/time/f;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lj$/time/chrono/d0;->L(Lj$/time/f;)Lj$/time/chrono/d0;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final I(Lj$/time/temporal/o;)Lj$/time/chrono/b;
+    .registers 2
+
+    invoke-super {p0, p1}, Lj$/time/chrono/d;->I(Lj$/time/temporal/o;)Lj$/time/chrono/b;
+
+    move-result-object p1
+
+    check-cast p1, Lj$/time/chrono/d0;
+
+    return-object p1
+.end method
+
+.method public final J()I
+    .registers 2
+
+    iget-object v0, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    iget v0, v0, Lj$/time/f;->a:I
+
+    add-int/lit16 v0, v0, -0x777
+
+    return v0
+.end method
+
+.method public final K(JLj$/time/temporal/q;)Lj$/time/chrono/d0;
+    .registers 11
+
+    instance-of v0, p3, Lj$/time/temporal/a;
+
+    if-eqz v0, :cond_a0
+
+    move-object v0, p3
+
+    check-cast v0, Lj$/time/temporal/a;
+
+    invoke-virtual {p0, v0}, Lj$/time/chrono/d0;->w(Lj$/time/temporal/q;)J
+
+    move-result-wide v1
+
+    cmp-long v3, v1, p1
+
+    if-nez v3, :cond_10
+
+    return-object p0
+
+    :cond_10
+    sget-object v1, Lj$/time/chrono/c0;->a:[I
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v2
+
+    aget v2, v1, v2
+
+    const/4 v3, 0x7
+
+    const/4 v4, 0x6
+
+    const/4 v5, 0x4
+
+    if-eq v2, v5, :cond_4a
+
+    const/4 v6, 0x5
+
+    if-eq v2, v6, :cond_25
+
+    if-eq v2, v4, :cond_4a
+
+    if-eq v2, v3, :cond_4a
+
+    goto :goto_60
+
+    :cond_25
+    sget-object p3, Lj$/time/chrono/b0;->c:Lj$/time/chrono/b0;
+
+    invoke-virtual {p3, v0}, Lj$/time/chrono/b0;->j(Lj$/time/temporal/a;)Lj$/time/temporal/u;
+
+    move-result-object p3
+
+    invoke-virtual {p3, p1, p2, v0}, Lj$/time/temporal/u;->b(JLj$/time/temporal/q;)V
+
+    invoke-virtual {p0}, Lj$/time/chrono/d0;->J()I
+
+    move-result p3
+
+    int-to-long v0, p3
+
+    const-wide/16 v2, 0xc
+
+    mul-long v0, v0, v2
+
+    iget-object p3, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    iget-short v2, p3, Lj$/time/f;->b:S
+
+    int-to-long v2, v2
+
+    add-long/2addr v0, v2
+
+    const-wide/16 v2, 0x1
+
+    sub-long/2addr v0, v2
+
+    sub-long/2addr p1, v0
+
+    invoke-virtual {p3, p1, p2}, Lj$/time/f;->O(J)Lj$/time/f;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lj$/time/chrono/d0;->L(Lj$/time/f;)Lj$/time/chrono/d0;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_4a
+    sget-object v2, Lj$/time/chrono/b0;->c:Lj$/time/chrono/b0;
+
+    invoke-virtual {v2, v0}, Lj$/time/chrono/b0;->j(Lj$/time/temporal/a;)Lj$/time/temporal/u;
+
+    move-result-object v2
+
+    invoke-virtual {v2, p1, p2, v0}, Lj$/time/temporal/u;->a(JLj$/time/temporal/q;)I
+
+    move-result v2
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v0
+
+    aget v0, v1, v0
+
+    if-eq v0, v5, :cond_89
+
+    if-eq v0, v4, :cond_7c
+
+    if-eq v0, v3, :cond_6b
+
+    :goto_60
+    iget-object v0, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    invoke-virtual {v0, p1, p2, p3}, Lj$/time/f;->R(JLj$/time/temporal/q;)Lj$/time/f;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lj$/time/chrono/d0;->L(Lj$/time/f;)Lj$/time/chrono/d0;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_6b
+    iget-object p1, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    invoke-virtual {p0}, Lj$/time/chrono/d0;->J()I
+
+    move-result p2
+
+    rsub-int p2, p2, 0x778
+
+    invoke-virtual {p1, p2}, Lj$/time/f;->U(I)Lj$/time/f;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lj$/time/chrono/d0;->L(Lj$/time/f;)Lj$/time/chrono/d0;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_7c
+    iget-object p1, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    add-int/lit16 v2, v2, 0x777
+
+    invoke-virtual {p1, v2}, Lj$/time/f;->U(I)Lj$/time/f;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lj$/time/chrono/d0;->L(Lj$/time/f;)Lj$/time/chrono/d0;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_89
+    iget-object p1, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    invoke-virtual {p0}, Lj$/time/chrono/d0;->J()I
+
+    move-result p2
+
+    const/4 p3, 0x1
+
+    if-lt p2, p3, :cond_95
+
+    add-int/lit16 v2, v2, 0x777
+
+    goto :goto_97
+
+    :cond_95
+    rsub-int v2, v2, 0x778
+
+    :goto_97
+    invoke-virtual {p1, v2}, Lj$/time/f;->U(I)Lj$/time/f;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lj$/time/chrono/d0;->L(Lj$/time/f;)Lj$/time/chrono/d0;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_a0
+    invoke-super {p0, p1, p2, p3}, Lj$/time/chrono/d;->c(JLj$/time/temporal/q;)Lj$/time/chrono/b;
+
+    move-result-object p1
+
+    check-cast p1, Lj$/time/chrono/d0;
+
+    return-object p1
+.end method
+
+.method public final L(Lj$/time/f;)Lj$/time/chrono/d0;
+    .registers 3
+
+    iget-object v0, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    invoke-virtual {p1, v0}, Lj$/time/f;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    return-object p0
+
+    :cond_9
+    new-instance v0, Lj$/time/chrono/d0;
+
+    invoke-direct {v0, p1}, Lj$/time/chrono/d0;-><init>(Lj$/time/f;)V
+
+    return-object v0
+.end method
+
+.method public final a()Lj$/time/chrono/m;
+    .registers 2
+
+    sget-object v0, Lj$/time/chrono/b0;->c:Lj$/time/chrono/b0;
+
+    return-object v0
+.end method
+
+.method public final bridge synthetic c(JLj$/time/temporal/q;)Lj$/time/chrono/b;
+    .registers 4
+
+    invoke-virtual {p0, p1, p2, p3}, Lj$/time/chrono/d0;->K(JLj$/time/temporal/q;)Lj$/time/chrono/d0;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final bridge synthetic c(JLj$/time/temporal/q;)Lj$/time/temporal/m;
+    .registers 4
+
+    invoke-virtual {p0, p1, p2, p3}, Lj$/time/chrono/d0;->K(JLj$/time/temporal/q;)Lj$/time/chrono/d0;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final d(JLj$/time/temporal/s;)Lj$/time/chrono/b;
+    .registers 4
+
+    invoke-super {p0, p1, p2, p3}, Lj$/time/chrono/d;->d(JLj$/time/temporal/s;)Lj$/time/chrono/b;
+
+    move-result-object p1
+
+    check-cast p1, Lj$/time/chrono/d0;
+
+    return-object p1
+.end method
+
+.method public final d(JLj$/time/temporal/s;)Lj$/time/temporal/m;
+    .registers 4
+
+    invoke-super {p0, p1, p2, p3}, Lj$/time/chrono/d;->d(JLj$/time/temporal/s;)Lj$/time/chrono/b;
+
+    move-result-object p1
+
+    check-cast p1, Lj$/time/chrono/d0;
+
+    return-object p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 3
+
+    if-ne p0, p1, :cond_4
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_4
+    instance-of v0, p1, Lj$/time/chrono/d0;
+
+    if-eqz v0, :cond_13
+
+    check-cast p1, Lj$/time/chrono/d0;
+
+    iget-object v0, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    iget-object p1, p1, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    invoke-virtual {v0, p1}, Lj$/time/f;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_13
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final hashCode()I
+    .registers 3
+
+    sget-object v0, Lj$/time/chrono/b0;->c:Lj$/time/chrono/b0;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget-object v0, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    invoke-virtual {v0}, Lj$/time/f;->hashCode()I
+
+    move-result v0
+
+    const v1, -0x769fa231
+
+    xor-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public final j(Lj$/time/f;)Lj$/time/temporal/m;
+    .registers 2
+
+    invoke-super {p0, p1}, Lj$/time/chrono/d;->I(Lj$/time/temporal/o;)Lj$/time/chrono/b;
+
+    move-result-object p1
+
+    check-cast p1, Lj$/time/chrono/d0;
+
+    return-object p1
+.end method
+
+.method public final k(Lj$/time/temporal/q;)Lj$/time/temporal/u;
+    .registers 6
+
+    instance-of v0, p1, Lj$/time/temporal/a;
+
+    if-eqz v0, :cond_58
+
+    invoke-static {p0, p1}, Lj$/com/android/tools/r8/a;->m(Lj$/time/chrono/b;Lj$/time/temporal/q;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4c
+
+    move-object v0, p1
+
+    check-cast v0, Lj$/time/temporal/a;
+
+    sget-object v1, Lj$/time/chrono/c0;->a:[I
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v2
+
+    aget v1, v1, v2
+
+    const/4 v2, 0x1
+
+    if-eq v1, v2, :cond_45
+
+    const/4 v2, 0x2
+
+    if-eq v1, v2, :cond_45
+
+    const/4 v2, 0x3
+
+    if-eq v1, v2, :cond_45
+
+    const/4 p1, 0x4
+
+    if-eq v1, p1, :cond_28
+
+    sget-object p1, Lj$/time/chrono/b0;->c:Lj$/time/chrono/b0;
+
+    invoke-virtual {p1, v0}, Lj$/time/chrono/b0;->j(Lj$/time/temporal/a;)Lj$/time/temporal/u;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_28
+    sget-object p1, Lj$/time/temporal/a;->YEAR:Lj$/time/temporal/a;
+
+    iget-object p1, p1, Lj$/time/temporal/a;->b:Lj$/time/temporal/u;
+
+    invoke-virtual {p0}, Lj$/time/chrono/d0;->J()I
+
+    move-result v0
+
+    if-gtz v0, :cond_39
+
+    iget-wide v0, p1, Lj$/time/temporal/u;->a:J
+
+    neg-long v0, v0
+
+    const-wide/16 v2, 0x778
+
+    add-long/2addr v0, v2
+
+    goto :goto_3e
+
+    :cond_39
+    iget-wide v0, p1, Lj$/time/temporal/u;->d:J
+
+    const-wide/16 v2, 0x777
+
+    sub-long/2addr v0, v2
+
+    :goto_3e
+    const-wide/16 v2, 0x1
+
+    invoke-static {v2, v3, v0, v1}, Lj$/time/temporal/u;->e(JJ)Lj$/time/temporal/u;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_45
+    iget-object v0, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    invoke-virtual {v0, p1}, Lj$/time/f;->k(Lj$/time/temporal/q;)Lj$/time/temporal/u;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_4c
+    new-instance v0, Lj$/time/temporal/t;
+
+    const-string v1, "Unsupported field: "
+
+    invoke-static {v1, p1}, Lj$/time/b;->a(Ljava/lang/String;Lj$/time/temporal/q;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_58
+    invoke-interface {p1, p0}, Lj$/time/temporal/q;->j(Lj$/time/temporal/n;)Lj$/time/temporal/u;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final s(JLj$/time/temporal/b;)Lj$/time/temporal/m;
+    .registers 4
+
+    invoke-super {p0, p1, p2, p3}, Lj$/time/chrono/d;->E(JLj$/time/temporal/s;)Lj$/time/chrono/b;
+
+    move-result-object p1
+
+    check-cast p1, Lj$/time/chrono/d0;
+
+    return-object p1
+.end method
+
+.method public final w(Lj$/time/temporal/q;)J
+    .registers 6
+
+    instance-of v0, p1, Lj$/time/temporal/a;
+
+    if-eqz v0, :cond_51
+
+    sget-object v0, Lj$/time/chrono/c0;->a:[I
+
+    move-object v1, p1
+
+    check-cast v1, Lj$/time/temporal/a;
+
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    aget v0, v0, v1
+
+    const/4 v1, 0x4
+
+    const/4 v2, 0x1
+
+    if-eq v0, v1, :cond_46
+
+    const/4 v1, 0x5
+
+    if-eq v0, v1, :cond_33
+
+    const/4 v1, 0x6
+
+    if-eq v0, v1, :cond_2d
+
+    const/4 v1, 0x7
+
+    if-eq v0, v1, :cond_23
+
+    iget-object v0, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    invoke-virtual {v0, p1}, Lj$/time/f;->w(Lj$/time/temporal/q;)J
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :cond_23
+    invoke-virtual {p0}, Lj$/time/chrono/d0;->J()I
+
+    move-result p1
+
+    if-lt p1, v2, :cond_2a
+
+    goto :goto_2b
+
+    :cond_2a
+    const/4 v2, 0x0
+
+    :goto_2b
+    int-to-long v0, v2
+
+    return-wide v0
+
+    :cond_2d
+    invoke-virtual {p0}, Lj$/time/chrono/d0;->J()I
+
+    move-result p1
+
+    int-to-long v0, p1
+
+    return-wide v0
+
+    :cond_33
+    invoke-virtual {p0}, Lj$/time/chrono/d0;->J()I
+
+    move-result p1
+
+    int-to-long v0, p1
+
+    const-wide/16 v2, 0xc
+
+    mul-long v0, v0, v2
+
+    iget-object p1, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    iget-short p1, p1, Lj$/time/f;->b:S
+
+    int-to-long v2, p1
+
+    add-long/2addr v0, v2
+
+    const-wide/16 v2, 0x1
+
+    sub-long/2addr v0, v2
+
+    return-wide v0
+
+    :cond_46
+    invoke-virtual {p0}, Lj$/time/chrono/d0;->J()I
+
+    move-result p1
+
+    if-lt p1, v2, :cond_4d
+
+    goto :goto_4f
+
+    :cond_4d
+    rsub-int/lit8 p1, p1, 0x1
+
+    :goto_4f
+    int-to-long v0, p1
+
+    return-wide v0
+
+    :cond_51
+    invoke-interface {p1, p0}, Lj$/time/temporal/q;->l(Lj$/time/temporal/n;)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final x()J
+    .registers 3
+
+    iget-object v0, p0, Lj$/time/chrono/d0;->a:Lj$/time/f;
+
+    invoke-virtual {v0}, Lj$/time/f;->x()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final y(Lj$/time/j;)Lj$/time/chrono/e;
+    .registers 3
+
+    new-instance v0, Lj$/time/chrono/g;
+
+    invoke-direct {v0, p0, p1}, Lj$/time/chrono/g;-><init>(Lj$/time/chrono/b;Lj$/time/j;)V
+
+    return-object v0
+.end method

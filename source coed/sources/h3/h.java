@@ -1,0 +1,10 @@
+package h3;
+
+import android.graphics.drawable.Drawable;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract class h {
+    public abstract Drawable a();
+
+    public abstract g b();
+}

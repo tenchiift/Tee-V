@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/selector_menu"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <studio.scillarium.icon.IconView
+        android:layout_gravity="start|center_vertical"
+        android:id="@+id/dir_icon"
+        android:padding="4dp"
+        android:layout_width="36dp"
+        android:layout_height="42dp"
+        android:tint="?attr/fg_normal"
+        android:alpha="0.7"/>
+    <studio.scillarium.ottnavigator.ui.views.OutlineTextView
+        android:textSize="?attr/font_normal"
+        android:textColor="?attr/fg_normal"
+        android:ellipsize="marquee"
+        android:gravity="start"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/dir_title"
+        android:padding="2dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textScaleX="0.9"
+        android:maxLines="2"
+        android:includeFontPadding="false"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:fontFamily="@font/clear"
+        android:layout_marginStart="42dp"/>
+</FrameLayout>

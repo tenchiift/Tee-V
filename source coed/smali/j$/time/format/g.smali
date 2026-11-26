@@ -1,0 +1,8 @@
+###### Class j$.time.format.g (j$.time.format.g)
+.class public interface abstract Lj$/time/format/g;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract i(Lj$/time/format/q;Ljava/lang/StringBuilder;)Z
+.end method

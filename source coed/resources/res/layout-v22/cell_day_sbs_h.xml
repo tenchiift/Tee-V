@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/item_bg_selector"
+    android:paddingLeft="@dimen/padding_list_item_h"
+    android:paddingTop="@dimen/padding_list_item_v"
+    android:paddingRight="@dimen/padding_list_item_h"
+    android:paddingBottom="@dimen/padding_list_item_v"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/padding_list_item_h"
+    android:paddingVertical="@dimen/padding_list_item_v">
+    <studio.scillarium.ottnavigator.ui.views.OutlineTextView
+        android:textSize="?attr/font_huge"
+        android:textColor="?attr/fg_highlight"
+        android:gravity="center_horizontal"
+        android:id="@+id/day_heading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textScaleX="0.95"
+        android:singleLine="true"
+        android:alpha="0.9"
+        android:fontFamily="@font/clear"/>
+</FrameLayout>

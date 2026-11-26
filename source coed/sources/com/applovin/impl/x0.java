@@ -1,0 +1,41 @@
+package com.applovin.impl;
+
+import com.applovin.impl.sdk.utils.JsonUtils;
+import com.huawei.hms.framework.common.hianalytics.CrashHianalyticsData;
+import java.util.ArrayList;
+import java.util.List;
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+/* JADX INFO: loaded from: classes.dex */
+public class x0 extends w0 {
+    public x0(JSONObject jSONObject, com.applovin.impl.sdk.l lVar) {
+        super(jSONObject, lVar);
+    }
+
+    public List f() {
+        y0 y0VarA;
+        JSONArray jSONArray = JsonUtils.getJSONArray(this.f8789b, "transitions", null);
+        ArrayList arrayList = new ArrayList();
+        for (int i10 = 0; i10 < jSONArray.length(); i10++) {
+            JSONObject jSONObject = JsonUtils.getJSONObject(jSONArray, i10, (JSONObject) null);
+            if (jSONObject != null && (y0VarA = y0.a(jSONObject, this.f8788a)) != null) {
+                arrayList.add(y0VarA);
+            }
+        }
+        return arrayList;
+    }
+
+    public String g() {
+        return b(CrashHianalyticsData.MESSAGE);
+    }
+
+    public String h() {
+        return b(com.huawei.openalliance.ad.constant.w.ck);
+    }
+
+    @Override // com.applovin.impl.w0
+    public String toString() {
+        return "ConsentFlowState{id=" + c() + ", type=" + d() + ", title=" + h() + ", message=" + g() + ", actions=" + f() + "}";
+    }
+}

@@ -1,0 +1,22 @@
+package com.ctc.wstx.shaded.msv_core.reader.relax.core;
+
+import com.ctc.wstx.shaded.msv_core.reader.AbortException;
+import com.ctc.wstx.shaded.msv_core.reader.ChildlessState;
+import com.ctc.wstx.shaded.msv_core.reader.GrammarReader;
+
+/* JADX INFO: loaded from: classes.dex */
+public class IncludeModuleState extends ChildlessState {
+    @Override // com.ctc.wstx.shaded.msv_core.reader.State
+    public void startSelf() {
+        super.startSelf();
+        String attribute = this.startTag.getAttribute("moduleLocation");
+        if (attribute == null) {
+            this.reader.reportError(GrammarReader.ERR_MISSING_ATTRIBUTE, "include", "moduleLocation");
+        } else {
+            try {
+                this.reader.switchSource(this, attribute, new RootModuleMergeState());
+            } catch (AbortException unused) {
+            }
+        }
+    }
+}

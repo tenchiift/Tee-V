@@ -1,0 +1,8 @@
+package com.unity3d.services.store.gpbl.listeners;
+
+import com.unity3d.services.store.gpbl.bridges.BillingResultBridge;
+
+/* JADX INFO: loaded from: classes3.dex */
+public interface ProductDetailsListener {
+    void onProductDetailsResponse(BillingResultBridge billingResultBridge, String str);
+}

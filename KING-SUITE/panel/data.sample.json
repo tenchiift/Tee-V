@@ -1,0 +1,7 @@
+{
+  "_comment": "SAMPLE config — copy to data.json on first deploy. Replace secret & adminPassword, or delete data.json entirely and let server.js generate fresh ones.",
+  "secret": "REPLACE_WITH_ANY_LONG_RANDOM_STRING",
+  "adminPassword": "CHANGE_ME",
+  "settings": { "deviceLimitDefault": 1 },
+  "users": []
+}

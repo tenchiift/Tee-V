@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:background="@drawable/item_bg_selector"
+    android:paddingLeft="@dimen/padding_list_item_h"
+    android:paddingTop="@dimen/padding_list_item_v"
+    android:paddingRight="@dimen/padding_list_item_h"
+    android:paddingBottom="@dimen/padding_list_item_v"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="44dp">
+    <net.steamcrafted.materialiconlib.MaterialIconView
+        android:padding="19dp"
+        android:layout_width="@dimen/list_icon_width"
+        android:layout_height="match_parent"
+        android:src="@drawable/ic_back"
+        android:tint="?attr/fg_normal"
+        android:alpha="0.6"/>
+    <studio.scillarium.ottnavigator.ui.views.OutlineTextView
+        android:textSize="?attr/font_large"
+        android:ellipsize="marquee"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/back_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textScaleX="0.9"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:includeFontPadding="false"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:fontFamily="sans-serif-condensed"/>
+</LinearLayout>

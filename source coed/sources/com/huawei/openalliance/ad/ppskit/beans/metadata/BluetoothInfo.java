@@ -1,0 +1,47 @@
+package com.huawei.openalliance.ad.ppskit.beans.metadata;
+
+import android.text.TextUtils;
+import com.huawei.openalliance.ad.ppskit.utils.de;
+
+/* JADX INFO: loaded from: classes3.dex */
+public class BluetoothInfo implements Comparable<BluetoothInfo> {
+    private String address;
+    private int bondState = 0;
+    private String name;
+
+    @Override // java.lang.Comparable
+    /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
+    public int compareTo(BluetoothInfo bluetoothInfo) {
+        if (bluetoothInfo == null) {
+            return -1;
+        }
+        return bluetoothInfo.bondState - this.bondState;
+    }
+
+    public String a() {
+        return this.name;
+    }
+
+    public void a(Integer num) {
+        this.bondState = num.intValue();
+    }
+
+    public void a(String str) {
+        if (TextUtils.isEmpty(str)) {
+            this.name = "";
+        }
+        this.name = de.n(str);
+    }
+
+    public String b() {
+        return this.address;
+    }
+
+    public void b(String str) {
+        this.address = str;
+    }
+
+    public Integer c() {
+        return Integer.valueOf(this.bondState);
+    }
+}

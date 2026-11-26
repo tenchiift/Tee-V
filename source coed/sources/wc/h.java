@@ -1,0 +1,8 @@
+package wc;
+
+import java.util.Iterator;
+
+/* JADX INFO: loaded from: classes3.dex */
+public interface h {
+    Iterator<T> iterator();
+}

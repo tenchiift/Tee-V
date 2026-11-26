@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<searchable xmlns:android="http://schemas.android.com/apk/res/android"
+    android:label="OTT Navigator"
+    android:hint="@string/search_bar"
+    android:searchSuggestAuthority="studio.scillarium.ottnavigator.search"
+    android:searchSuggestIntentAction="android.intent.action.VIEW"
+    android:searchSuggestIntentData="ottnav://search"
+    android:voiceSearchMode="launchRecognizer|showVoiceSearchButton"
+    android:searchSuggestThreshold="1"
+    android:includeInGlobalSearch="true"
+    android:queryAfterZeroResults="false"
+    android:searchSettingsDescription="Search channels and VOD content in OTT Navigator"/>

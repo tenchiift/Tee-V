@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/selector_menu"
+    android:layout_width="@dimen/menu_item_width"
+    android:layout_height="match_parent">
+    <studio.scillarium.icon.IconView
+        android:layout_gravity="center"
+        android:id="@+id/menu_button_icon"
+        android:padding="6dp"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:tint="?attr/fg_normal"
+        android:alpha="0.7"/>
+</FrameLayout>
